@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário para fãs de Sobrenatural</title>
+</head>
+<body>
+
+    <h1>Formulário para fãs de Sobrenatural</h1>
+    <p>Responda às perguntas abaixo e descubra se você é um verdadeiro caçador!</p>
+
+   <form action="https://webhook.site/f6c23054-55f6-4747-b86a-5ea5d2742be8" method="get">
+
+    
+        <details>
+
+    <summary>⚠ Atenção antes de responder</summary>
+
+    <p>
+        Este formulário é destinado apenas para fãs de Sobrenatural.
+        Responda com sinceridade!
+    </p>
+</details><br><br>
+    
+    <fieldset>
+      <legend>Suas Informações</legend>
+      
+      <label for="nome">Nome:</label><br><br>
+      <input type="text" id="nome" name="nome" required><br><br>
+      
+      <label for="email">Email:</label><br><br>
+      <input type="email" id="email" name="email" required><br><br>
+    </fieldset>
+    
+    <fieldset>
+        <legend>Sua Experiência Com Sobrenatural</legend>
+        
+        <fieldset>
+            
+            <legend>Dados Básicos </legend>
+        
+        <label>Você já terminou a série?</label><br>
+
+<input type="radio" id="sim" name="assistiu" value="Sim">
+<label for="sim">Sim</label><br>
+
+<input type="radio" id="assistindo" name="assistiu" value="Ainda estou assistindo">
+<label for="assistindo">Ainda estou assistindo</label><br>
+
+<input type="radio" id="nao" name="assistiu" value="Não">
+<label for="nao">Não</label><br><br>
+
+<label for="nota">Quanto você gosta de Sobrenatural? (0 a 10)</label><br>
+
+<input type="range" id="nota" name="nota" min="0" max="10"></input>
+<br><br>
+
+<label for="data">Quando você começou a assistir?</label><br>
+
+<input type="date" id="data" name="data">
+<br><br>
+
+<label for="vezes">Quantas vezes você já reassistiu a série?</label>
+
+<input type="number" id="vezes" name="vezes" min="0"></input>
+<br><br>
+
+        </fieldset>
+
+<label>Qual sua temporada favorita?</label><br>
+
+<input type="radio" id="entre 1 a 3" name="temp" value="Entre 1 a 3">
+<label for="Entre 1 a 3">Entre 1 a 3</label><br><br>
+
+<input type="radio" id="entre 4 a 7" name="temp" value="Entre 4 a 7">
+<label for="Entre 4 a 7">Entre 4 a 7</label><br><br>
+
+<input type="radio" id="entre 8 a 11" name="temp" value="Entre 8 a 11">
+<label for="Entre 8 a 11">Entre 8 a 11</label><br><br>
+
+<input type="radio" id="entre 12 a 15" name="temp" value="Entre 12 a 15">
+<label for="Entre 12 a 15">Entre 12 a 15</label><br><br>
+
+
+<label>Quais são seus personagens favoritos?</label><br>
+
+<input type="checkbox" id="dean" name="personagens" value="Dean Winchester">
+<label for="dean">Dean Winchester</label><br>
+
+<input type="checkbox" id="sam" name="personagens" value="Sam Winchester">
+<label for="sam">Sam Winchester</label><br>
+
+<input type="checkbox" id="castiel" name="personagens" value="Castiel">
+<label for="castiel">Castiel</label><br>
+
+<input type="checkbox" id="bobby" name="personagens" value="Bobby Singer">
+<label for="bobby">Bobby Singer</label><br>
+
+<input type="checkbox" id="outro" name="personagens" value="outro">
+<label for="outro">Outro</label><br><br>
+
+<label for="criatura">Qual é sua criatura favorita?</label><br>
+
+<select id="criatura" name="criatura">
+    
+    <optgroup label="Seres Celestiais">
+        <option>Anjo</option>
+        <option>Arcanjo</option>
+        <option>Nephilim</option>
+    </optgroup>
+    
+    <optgroup label="Monstros">
+        <option>Vampiro</option>
+        <option>Lobisomem</option>
+        <option>Leviatã</option>
+        <option>Bruxa </option>
+        <option>Cães do Inferno</option>
+        <option>Rugaru</option>
+        <option>Lilith</option>
+        <option>Metamorfo</option>
+    </optgroup>
+        
+    <optgroup label="Espíritos">
+        <option>Fantasmas</option>
+        <option>Demônios</option>
+        <option>Polteigeist</option>
+    </optgroup>
+        
+</select>
+
+<br><br>
+
+<label for="cacador">Com qual caçador você mais se identifica?</label><br>
+
+<input list="cacadores" id="cacador" name="cacador" placeholder="Digite ou escolha um caçador">
+
+<datalist id="cacadores">
+    <option value="Dean Winchester">
+    <option value="Sam Winchester">
+    <option value="Bobby Singer">
+    <option value="Ellen Harvelle">
+    <option value="Jo Harvelle">
+    <option value="John Winchester">
+    <option value="Mary Winchester">
+    <option value="Jody Mills">
+    <option value="Donna Hanscum">
+    <option value="Charlie Bradbury">
+</datalist>
+
+<br><br>
+
+<label for="momento">Qual foi o seu momento favorito da série?</label><br>
+
+<textarea id="momento" name="momento" rows="5" cols="40"></textarea>
+<br><br>
+
+<input type="submit" value="Entrar no Bunker🗝️">
+
+    </fieldset>
+    
+    </form>
+
+</body>
+</html>
